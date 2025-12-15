@@ -1,0 +1,14 @@
+# Maven
+/target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# SO
+.DS_Store
+
